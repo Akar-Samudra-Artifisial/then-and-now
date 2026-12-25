@@ -1,0 +1,123 @@
+{
+ "id": "clements_1928_2014_modern",
+ "pair_id": "clements_1928_2014",
+ "glacier": "Clements Glacier",
+ "era": "modern",
+ "date": "10/7/2014",
+ "photographer": "D Fagre",
+ "station_lat": 48.689171,
+ "station_lon": -113.737542,
+ "station_elev": 2216.6,
+ "station_source": "USGS data release doi:10.5066/P9CQDA7S (Photo Latitude/Longitude foto modern)",
+ "source_url": "https://www.sciencebase.gov/catalog/item/5d530e13e4b01d82ce8e2a3d",
+ "credit": "D Fagre / USGS Glacier Field Station, Glacier National Park, MT (USGS, domain publik)",
+ "license": "USGS — domain publik (lihat rights_url)",
+ "rights_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+ "image_file": "data/photos/clements_1928_2014_modern.jpg",
+ "width": 404,
+ "height": 271,
+ "peaks": [
+  {
+   "name": "Mount Gould",
+   "kind": "gnis-summit",
+   "lat": 48.74259159999999,
+   "lon": -113.7149857,
+   "z": 2908.5,
+   "u": 139.0,
+   "v": 58.0,
+   "u_visual": 150.0,
+   "v_visual": 62.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.31
+  },
+  {
+   "name": "min@21.5",
+   "kind": "dem-skyline",
+   "lat": 48.73714704200934,
+   "lon": -113.71193789552258,
+   "z": 2585.0,
+   "u": 194.0,
+   "v": 91.0,
+   "u_visual": 205.0,
+   "v_visual": 100.0,
+   "snapped": true,
+   "confidence": "low",
+   "sanity_resid_deg": 0.449
+  },
+  {
+   "name": "Bishops Cap",
+   "kind": "gnis-summit",
+   "lat": 48.7247477,
+   "lon": -113.7096859,
+   "z": 2773.9,
+   "u": 302.0,
+   "v": 61.0,
+   "u_visual": 310.0,
+   "v_visual": 75.0,
+   "snapped": true,
+   "confidence": "low",
+   "sanity_resid_deg": 0.178
+  }
+ ],
+ "gcps": [
+  {
+   "name": "Mount Gould",
+   "kind": "gnis-summit",
+   "lat": 48.74259159999999,
+   "lon": -113.7149857,
+   "z": 2908.5,
+   "u": 139.0,
+   "v": 58.0,
+   "u_visual": 150.0,
+   "v_visual": 62.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.31
+  },
+  {
+   "name": "min@21.5",
+   "kind": "dem-skyline",
+   "lat": 48.73714704200934,
+   "lon": -113.71193789552258,
+   "z": 2585.0,
+   "u": 194.0,
+   "v": 91.0,
+   "u_visual": 205.0,
+   "v_visual": 100.0,
+   "snapped": true,
+   "confidence": "low",
+   "sanity_resid_deg": 0.449
+  },
+  {
+   "name": "Bishops Cap",
+   "kind": "gnis-summit",
+   "lat": 48.7247477,
+   "lon": -113.7096859,
+   "z": 2773.9,
+   "u": 302.0,
+   "v": 61.0,
+   "u_visual": 310.0,
+   "v_visual": 75.0,
+   "snapped": true,
+   "confidence": "low",
+   "sanity_resid_deg": 0.178
+  }
+ ],
+ "pose_gcp": {
+  "yaw": 22.54,
+  "pitch": 0.91,
+  "roll": 4.95,
+  "fov": 29.22
+ },
+ "residual_deg": {
+  "median": 0.31,
+  "max": 0.449
+ },
+ "sanity_notes": [],
+ "annotator": "agent-visual",
+ "note": "3 GCP: Mount Gould, min@21.5, Bishops Cap",
+ "status": "rejected",
+ "rejected_reason": "ditolak audit GT: ketiga GCP (Mount Gould el 6,4°, min@21.5 3,8°, Bishops Cap 7,2°) berada di bawah skyline DEM (~8,5°) → tertutup punggungan dekat, salah identifikasi; sky_iou pada pose GT 0,347 (<0,85). Pose matcher (sky_iou 0,983) tidak dipakai sebagai GT",
+ "sky_iou_gt_pose": 0.347
+}

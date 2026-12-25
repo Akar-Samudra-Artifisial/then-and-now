@@ -1,0 +1,14 @@
+{
+ "status": "skipped",
+ "points_px": [],
+ "points_norm": [],
+ "width": 1260,
+ "height": 894,
+ "confidence": null,
+ "note": null,
+ "model": null,
+ "vlm_calls": 0,
+ "reason": "no_api_key",
+ "retry_allowed": false,
+ "auto_suggest": false
+}

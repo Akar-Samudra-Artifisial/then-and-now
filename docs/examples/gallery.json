@@ -1,0 +1,92 @@
+[
+ {
+  "id": "chaney_1911_2005",
+  "glacier": "Chaney Glacier",
+  "year_then": 1911,
+  "year_now": 2005,
+  "then_url": "http://localhost:8000/files/gallery/img/chaney_1911_2005_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/chaney_1911_2005_now.jpg",
+  "credit": "Then: MR Campbell (1911, USGS Photographic Library); Now: K Milone (2005, USGS Glacier Field Station, Glacier National Park, MT). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/5d3f4174e4b01d82ce8d92c2",
+  "source_url": "https://www.sciencebase.gov/catalog/item/5d3f4174e4b01d82ce8d92c2",
+  "station": {
+   "lat": 48.858589,
+   "lon": -113.828848
+  }
+ },
+ {
+  "id": "grinnell_1920_2008_2",
+  "glacier": "Grinnell Glacier",
+  "year_then": 1920,
+  "year_now": 2008,
+  "then_url": "http://localhost:8000/files/gallery/img/grinnell_1920_2008_2_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/grinnell_1920_2008_2_now.jpg",
+  "credit": "Then: WC Alden (1920, USGS Photographic Library); Now: C Miller (2008, USGS Glacier Field Station, Glacier National Park, MT). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/5ef3b45582ced62aaae3f0bb",
+  "source_url": "https://www.sciencebase.gov/catalog/item/5ef3b45582ced62aaae3f0bb",
+  "station": {
+   "lat": 48.749657,
+   "lon": -113.709916
+  }
+ },
+ {
+  "id": "grinnell_gem_salamander_1911_2008",
+  "glacier": "Grinnell Glacier",
+  "year_then": 1911,
+  "year_now": 2008,
+  "then_url": "http://localhost:8000/files/gallery/img/grinnell_gem_salamander_1911_2008_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/grinnell_gem_salamander_1911_2008_now.jpg",
+  "credit": "Then: TW Stanton (1911, USGS Photographic Library); Now: L McKeon (2008, USGS Glacier Field Station, Glacier National Park, MT). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/5ef3c4b282ced62aaae3f14b",
+  "source_url": "https://www.sciencebase.gov/catalog/item/5ef3c4b282ced62aaae3f14b",
+  "station": {
+   "lat": 48.775772,
+   "lon": -113.697424
+  }
+ },
+ {
+  "id": "jackson_1941_2019",
+  "glacier": "Jackson Glacier",
+  "year_then": 1941,
+  "year_now": 2019,
+  "then_url": "http://localhost:8000/files/gallery/img/jackson_1941_2019_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/jackson_1941_2019_now.jpg",
+  "credit": "Then: Marion Post Wolcott (1941). Library of Congress, Prints & Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives; Now: L McKeon (2019, Glaciers of Glacier National Park Repeat Photography). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/6070ac45d34ef998701adf78",
+  "source_url": "https://www.sciencebase.gov/catalog/item/6070ac45d34ef998701adf78",
+  "station": {
+   "lat": 48.678272,
+   "lon": -113.653962
+  }
+ },
+ {
+  "id": "shepard_1913_2005",
+  "glacier": "Shepard Glacier",
+  "year_then": 1913,
+  "year_now": 2005,
+  "then_url": "http://localhost:8000/files/gallery/img/shepard_1913_2005_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/shepard_1913_2005_now.jpg",
+  "credit": "Then: WC Alden (1913, USGS Photographic Library); Now: B Reardon (2005, USGS Glacier Field Station, Glacier National Park, MT). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/5ef4f25182ced62aaae69e0e",
+  "source_url": "https://www.sciencebase.gov/catalog/item/5ef4f25182ced62aaae69e0e",
+  "station": {
+   "lat": 48.870185,
+   "lon": -113.835122
+  }
+ },
+ {
+  "id": "swiftcurrent_1911_2013",
+  "glacier": "Swiftcurrent Glacier",
+  "year_then": 1911,
+  "year_now": 2013,
+  "then_url": "http://localhost:8000/files/gallery/img/swiftcurrent_1911_2013_then.jpg",
+  "now_url": "http://localhost:8000/files/gallery/img/swiftcurrent_1911_2013_now.jpg",
+  "credit": "Then: MR Campbell (1911, USGS Photographic Library); Now: L McKeon (2013, Glaciers of Glacier National Park Repeat Photography). USGS Repeat Photography Project.",
+  "rights_url": "https://www.sciencebase.gov/catalog/item/5ef51a6382ced62aaae69ed8",
+  "source_url": "https://www.sciencebase.gov/catalog/item/5ef51a6382ced62aaae69ed8",
+  "station": {
+   "lat": 48.780648,
+   "lon": -113.756731
+  }
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "shepard_1913_2005",
+  "width": 1260,
+  "height": 865,
+  "ice_front_px": [
+    [
+      399,
+      588
+    ],
+    [
+      473,
+      651
+    ],
+    [
+      546,
+      688
+    ],
+    [
+      620,
+      693
+    ],
+    [
+      714,
+      672
+    ],
+    [
+      819,
+      641
+    ]
+  ],
+  "note": "Lower edge of the Shepard Glacier ice.",
+  "annotated_by": "agent, visual inspection of the historic photo"
+}

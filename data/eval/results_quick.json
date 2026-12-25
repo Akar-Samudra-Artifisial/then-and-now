@@ -1,0 +1,1739 @@
+{
+ "meta": {
+  "date": "2026-12-25",
+  "quick": true,
+  "seed": 20261225,
+  "threshold": 0.4376,
+  "g1_deg": 1.0,
+  "radii_m": [
+   100.0,
+   250.0,
+   500.0
+  ],
+  "offset_dirs": 1,
+  "mc_samples": 50,
+  "mc_seeds": [
+   0
+  ],
+  "workers": 8,
+  "duration_s": 244.7,
+  "machine": "Darwin arm64, 8 CPU",
+  "ground_truth": "agent-visual GCPs from the spike (not human annotation)",
+  "pending": {
+   "locate_vlm": "pending API key (NEBIUS_API_KEY)",
+   "ice_front_vlm": "pending API key; run scripts/eval_ice_front.py"
+  }
+ },
+ "pose": {
+  "summary": {
+   "all": {
+    "n": 6,
+    "top1_correct": {
+     "k": 2,
+     "n": 6,
+     "p": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "median_err_deg": 23.105,
+    "oracle_top3": {
+     "k": 3,
+     "n": 6,
+     "p": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "oracle_top5": {
+     "k": 3,
+     "n": 6,
+     "p": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "auroc_conf": 1.0,
+    "coverage_auto": {
+     "k": 2,
+     "n": 6,
+     "p": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "precision_auto": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "ci95": [
+      0.342,
+      1.0
+     ]
+    },
+    "median_err_auto_deg": 0.327,
+    "one_click_correct": 0.611,
+    "multi_click_correct": 0.764,
+    "hybrid_correct": 0.861,
+    "hybrid_mean_clicks": 1.36,
+    "recovered_by_one_click": 0.417
+   },
+   "usgs": {
+    "n": 3,
+    "top1_correct": {
+     "k": 0,
+     "n": 3,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.562
+     ]
+    },
+    "median_err_deg": 44.224,
+    "oracle_top3": {
+     "k": 1,
+     "n": 3,
+     "p": 0.333,
+     "ci95": [
+      0.061,
+      0.792
+     ]
+    },
+    "oracle_top5": {
+     "k": 1,
+     "n": 3,
+     "p": 0.333,
+     "ci95": [
+      0.061,
+      0.792
+     ]
+    },
+    "auroc_conf": null,
+    "coverage_auto": {
+     "k": 0,
+     "n": 3,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.562
+     ]
+    },
+    "precision_auto": null,
+    "median_err_auto_deg": null,
+    "one_click_correct": 0.556,
+    "multi_click_correct": 0.806,
+    "hybrid_correct": 0.889,
+    "hybrid_mean_clicks": 1.72,
+    "recovered_by_one_click": 0.556
+   },
+   "commons": {
+    "n": 3,
+    "top1_correct": {
+     "k": 2,
+     "n": 3,
+     "p": 0.667,
+     "ci95": [
+      0.208,
+      0.939
+     ]
+    },
+    "median_err_deg": 0.366,
+    "oracle_top3": {
+     "k": 2,
+     "n": 3,
+     "p": 0.667,
+     "ci95": [
+      0.208,
+      0.939
+     ]
+    },
+    "oracle_top5": {
+     "k": 2,
+     "n": 3,
+     "p": 0.667,
+     "ci95": [
+      0.208,
+      0.939
+     ]
+    },
+    "auroc_conf": 1.0,
+    "coverage_auto": {
+     "k": 2,
+     "n": 3,
+     "p": 0.667,
+     "ci95": [
+      0.208,
+      0.939
+     ]
+    },
+    "precision_auto": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "ci95": [
+      0.342,
+      1.0
+     ]
+    },
+    "median_err_auto_deg": 0.327,
+    "one_click_correct": 0.667,
+    "multi_click_correct": 0.722,
+    "hybrid_correct": 0.833,
+    "hybrid_mean_clicks": 1.0,
+    "recovered_by_one_click": 0.0
+   }
+  },
+  "photos": [
+   {
+    "id": "blackfoot_and_jackson_1914_2009_historic",
+    "set": "usgs",
+    "era": "historic",
+    "n_gcp": 3,
+    "width": 1260,
+    "height": 472,
+    "conf": 0.3092,
+    "status": "needs_click",
+    "pose": {
+     "yaw": 240.126,
+     "pitch": -2.923,
+     "roll": 0.552,
+     "fov": 57.133
+    },
+    "err_deg": 1.987,
+    "err_topk_deg": [
+     1.987,
+     169.839,
+     33.215,
+     19.095,
+     103.14
+    ],
+    "sky_iou": 0.676,
+    "sky_coverage": 0.738,
+    "t": {
+     "pano_or_cache_s": 0.75,
+     "skyline_s": 0.23,
+     "topk_s": 24.15,
+     "one_click_s": 1.62
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 2.216,
+      "conf": 0.2972
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 5.229,
+      "conf": 0.2343
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 7.83,
+      "conf": 0.0861
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1
+      ],
+      "err_deg": 0.566
+     },
+     {
+      "click": [
+       0,
+       2
+      ],
+      "err_deg": 0.643
+     },
+     {
+      "click": [
+       1,
+       2
+      ],
+      "err_deg": 1.828
+     }
+    ],
+    "multi_k": 2
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_modern",
+    "set": "usgs",
+    "era": "modern",
+    "n_gcp": 3,
+    "width": 1260,
+    "height": 467,
+    "conf": 0.3589,
+    "status": "needs_click",
+    "pose": {
+     "yaw": 290.554,
+     "pitch": -0.897,
+     "roll": 0.109,
+     "fov": 24.631
+    },
+    "err_deg": 44.224,
+    "err_topk_deg": [
+     44.224,
+     2.179,
+     17.833,
+     132.985,
+     41.613
+    ],
+    "sky_iou": 0.817,
+    "sky_coverage": 0.952,
+    "t": {
+     "pano_or_cache_s": 0.76,
+     "skyline_s": 0.21,
+     "topk_s": 13.91,
+     "one_click_s": 1.51
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 1.895,
+      "conf": 0.3461
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 0.491,
+      "conf": 0.4468
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 0.453,
+      "conf": 0.3765
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1
+      ],
+      "err_deg": 0.764
+     },
+     {
+      "click": [
+       0,
+       2
+      ],
+      "err_deg": 0.72
+     },
+     {
+      "click": [
+       1,
+       2
+      ],
+      "err_deg": 0.59
+     }
+    ],
+    "multi_k": 2
+   },
+   {
+    "id": "boulder_1910_2007_historic",
+    "set": "usgs",
+    "era": "historic",
+    "n_gcp": 4,
+    "width": 1260,
+    "height": 714,
+    "conf": 0.4062,
+    "status": "needs_click",
+    "pose": {
+     "yaw": 308.477,
+     "pitch": -2.058,
+     "roll": 2.558,
+     "fov": 18.274
+    },
+    "err_deg": 66.054,
+    "err_topk_deg": [
+     66.054,
+     0.393,
+     53.062,
+     17.877,
+     74.359
+    ],
+    "sky_iou": 0.81,
+    "sky_coverage": 0.837,
+    "t": {
+     "pano_or_cache_s": 0.74,
+     "skyline_s": 0.31,
+     "topk_s": 23.4,
+     "one_click_s": 1.31
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 0.547,
+      "conf": 0.5313
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 0.51,
+      "conf": 0.564
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 0.985,
+      "conf": 0.4398
+     },
+     {
+      "click": [
+       3
+      ],
+      "err_deg": 0.711,
+      "conf": 0.2904
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1,
+       2
+      ],
+      "err_deg": 1.136
+     },
+     {
+      "click": [
+       0,
+       1,
+       3
+      ],
+      "err_deg": 0.289
+     },
+     {
+      "click": [
+       0,
+       2,
+       3
+      ],
+      "err_deg": 0.239
+     },
+     {
+      "click": [
+       1,
+       2,
+       3
+      ],
+      "err_deg": 0.599
+     }
+    ],
+    "multi_k": 3
+   },
+   {
+    "id": "cmns_011",
+    "set": "commons",
+    "era": "modern",
+    "n_gcp": 4,
+    "width": 1280,
+    "height": 720,
+    "conf": 0.0635,
+    "status": "needs_click",
+    "pose": {
+     "yaw": 336.226,
+     "pitch": 30.0,
+     "roll": -6.725,
+     "fov": 45.29
+    },
+    "err_deg": 81.373,
+    "err_topk_deg": [
+     81.373,
+     30.84,
+     93.207,
+     48.092
+    ],
+    "sky_iou": 0.141,
+    "sky_coverage": 0.466,
+    "t": {
+     "pano_or_cache_s": 0.75,
+     "skyline_s": 0.32,
+     "topk_s": 26.31,
+     "one_click_s": 0.81
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 8.826,
+      "conf": 0.0008
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 5.678,
+      "conf": 0.0017
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 8.966,
+      "conf": 0.0017
+     },
+     {
+      "click": [
+       3
+      ],
+      "err_deg": 10.52,
+      "conf": 0.0618
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1,
+       2
+      ],
+      "err_deg": 3.047
+     },
+     {
+      "click": [
+       0,
+       1,
+       3
+      ],
+      "err_deg": 0.704
+     },
+     {
+      "click": [
+       0,
+       2,
+       3
+      ],
+      "err_deg": 0.887
+     },
+     {
+      "click": [
+       1,
+       2,
+       3
+      ],
+      "err_deg": 1.859
+     }
+    ],
+    "multi_k": 3
+   },
+   {
+    "id": "cmns_031",
+    "set": "commons",
+    "era": "modern",
+    "n_gcp": 3,
+    "width": 1280,
+    "height": 745,
+    "conf": 0.7436,
+    "status": "auto",
+    "pose": {
+     "yaw": 97.248,
+     "pitch": 5.877,
+     "roll": -0.798,
+     "fov": 35.011
+    },
+    "err_deg": 0.366,
+    "err_topk_deg": [
+     0.366,
+     147.382,
+     156.441,
+     168.098
+    ],
+    "sky_iou": 0.984,
+    "sky_coverage": 0.902,
+    "t": {
+     "pano_or_cache_s": 0.74,
+     "skyline_s": 0.29,
+     "topk_s": 24.44,
+     "one_click_s": 1.08
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 0.363,
+      "conf": 0.6346
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 0.472,
+      "conf": 0.5637
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 0.628,
+      "conf": 0.742
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1
+      ],
+      "err_deg": 1.254
+     },
+     {
+      "click": [
+       0,
+       2
+      ],
+      "err_deg": 0.698
+     },
+     {
+      "click": [
+       1,
+       2
+      ],
+      "err_deg": 0.87
+     }
+    ],
+    "multi_k": 2
+   },
+   {
+    "id": "cmns_035",
+    "set": "commons",
+    "era": "modern",
+    "n_gcp": 4,
+    "width": 1280,
+    "height": 710,
+    "conf": 0.7432,
+    "status": "auto",
+    "pose": {
+     "yaw": 145.036,
+     "pitch": 2.834,
+     "roll": -0.784,
+     "fov": 28.428
+    },
+    "err_deg": 0.287,
+    "err_topk_deg": [
+     0.287,
+     47.768,
+     60.008,
+     61.753
+    ],
+    "sky_iou": 0.986,
+    "sky_coverage": 0.809,
+    "t": {
+     "pano_or_cache_s": 0.73,
+     "skyline_s": 0.28,
+     "topk_s": 23.21,
+     "one_click_s": 1.3
+    },
+    "one": [
+     {
+      "click": [
+       0
+      ],
+      "err_deg": 0.139,
+      "conf": 0.6272
+     },
+     {
+      "click": [
+       1
+      ],
+      "err_deg": 0.441,
+      "conf": 0.7178
+     },
+     {
+      "click": [
+       2
+      ],
+      "err_deg": 0.326,
+      "conf": 0.7353
+     },
+     {
+      "click": [
+       3
+      ],
+      "err_deg": 0.379,
+      "conf": 0.6208
+     }
+    ],
+    "multi": [
+     {
+      "click": [
+       0,
+       1,
+       2
+      ],
+      "err_deg": 0.386
+     },
+     {
+      "click": [
+       0,
+       1,
+       3
+      ],
+      "err_deg": 0.322
+     },
+     {
+      "click": [
+       0,
+       2,
+       3
+      ],
+      "err_deg": 0.065
+     },
+     {
+      "click": [
+       1,
+       2,
+       3
+      ],
+      "err_deg": 0.43
+     }
+    ],
+    "multi_k": 3
+   }
+  ]
+ },
+ "sensitivity": {
+  "summary": [
+   {
+    "radius_m": 0.0,
+    "n": 6,
+    "correct": {
+     "k": 2,
+     "n": 6,
+     "p": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "median_err_deg": 23.105,
+    "auto_share": 0.333,
+    "correct_given_base_ok": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "ci95": [
+      0.342,
+      1.0
+     ]
+    },
+    "floor_median_deg": 0.0,
+    "within_floor": {
+     "k": 2,
+     "n": 6,
+     "p": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "auto_within_floor": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "ci95": [
+      0.342,
+      1.0
+     ]
+    },
+    "gross": {
+     "k": 3,
+     "n": 6,
+     "p": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    }
+   },
+   {
+    "radius_m": 100.0,
+    "n": 6,
+    "correct": {
+     "k": 1,
+     "n": 6,
+     "p": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    },
+    "median_err_deg": 26.913,
+    "auto_share": 0.167,
+    "auto_precision": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.207,
+      1.0
+     ]
+    },
+    "correct_given_base_ok": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "ci95": [
+      0.095,
+      0.905
+     ]
+    },
+    "errors": 0,
+    "floor_median_deg": 0.81,
+    "within_floor": {
+     "k": 1,
+     "n": 6,
+     "p": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    },
+    "auto_within_floor": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "ci95": [
+      0.207,
+      1.0
+     ]
+    },
+    "gross": {
+     "k": 3,
+     "n": 6,
+     "p": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    }
+   },
+   {
+    "radius_m": 250.0,
+    "n": 6,
+    "correct": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "median_err_deg": 96.714,
+    "auto_share": 0.0,
+    "auto_precision": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "correct_given_base_ok": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.658
+     ]
+    },
+    "errors": 0,
+    "floor_median_deg": 1.96,
+    "within_floor": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "auto_within_floor": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "gross": {
+     "k": 6,
+     "n": 6,
+     "p": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    }
+   },
+   {
+    "radius_m": 500.0,
+    "n": 6,
+    "correct": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "median_err_deg": 44.73,
+    "auto_share": 0.0,
+    "auto_precision": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "correct_given_base_ok": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.658
+     ]
+    },
+    "errors": 0,
+    "floor_median_deg": 3.917,
+    "within_floor": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "auto_within_floor": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "gross": {
+     "k": 5,
+     "n": 6,
+     "p": 0.833,
+     "ci95": [
+      0.436,
+      0.97
+     ]
+    }
+   }
+  ],
+  "runs": [
+   {
+    "id": "blackfoot_and_jackson_1914_2009_historic",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 2.749,
+    "conf": 0.2481,
+    "status": "needs_click",
+    "parallax_floor_deg": 0.81
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_historic",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 97.992,
+    "conf": 0.2127,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.96
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_historic",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 100.972,
+    "conf": 0.2679,
+    "status": "needs_click",
+    "parallax_floor_deg": 4.102
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_modern",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 44.544,
+    "conf": 0.3349,
+    "status": "needs_click",
+    "parallax_floor_deg": 0.81
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_modern",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 42.412,
+    "conf": 0.3493,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.96
+   },
+   {
+    "id": "blackfoot_and_jackson_1914_2009_modern",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 6.606,
+    "conf": 0.4269,
+    "status": "needs_click",
+    "parallax_floor_deg": 4.102
+   },
+   {
+    "id": "boulder_1910_2007_historic",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 9.282,
+    "conf": 0.2166,
+    "status": "needs_click",
+    "parallax_floor_deg": 0.897
+   },
+   {
+    "id": "boulder_1910_2007_historic",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 159.199,
+    "conf": 0.2848,
+    "status": "needs_click",
+    "parallax_floor_deg": 3.206
+   },
+   {
+    "id": "boulder_1910_2007_historic",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 23.715,
+    "conf": 0.2997,
+    "status": "needs_click",
+    "parallax_floor_deg": 3.732
+   },
+   {
+    "id": "cmns_011",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 92.086,
+    "conf": 0.0703,
+    "status": "needs_click",
+    "parallax_floor_deg": 0.293
+   },
+   {
+    "id": "cmns_011",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 53.627,
+    "conf": 0.0584,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.812
+   },
+   {
+    "id": "cmns_011",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 47.155,
+    "conf": 0.0559,
+    "status": "needs_click",
+    "parallax_floor_deg": 3.289
+   },
+   {
+    "id": "cmns_031",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 0.36,
+    "conf": 0.6568,
+    "status": "auto",
+    "parallax_floor_deg": 0.077
+   },
+   {
+    "id": "cmns_031",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 157.383,
+    "conf": 0.2978,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.253
+   },
+   {
+    "id": "cmns_031",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 150.642,
+    "conf": 0.2771,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.153
+   },
+   {
+    "id": "cmns_035",
+    "radius_m": 100.0,
+    "bearing": 267.0,
+    "err_deg": 47.376,
+    "conf": 0.3172,
+    "status": "needs_click",
+    "parallax_floor_deg": 1.18
+   },
+   {
+    "id": "cmns_035",
+    "radius_m": 250.0,
+    "bearing": 359.9,
+    "err_deg": 95.436,
+    "conf": 0.38,
+    "status": "needs_click",
+    "parallax_floor_deg": 2.791
+   },
+   {
+    "id": "cmns_035",
+    "radius_m": 500.0,
+    "bearing": 299.3,
+    "err_deg": 42.306,
+    "conf": 0.2528,
+    "status": "needs_click",
+    "parallax_floor_deg": 4.424
+   }
+  ]
+ },
+ "gallery": {
+  "items": [
+   {
+    "id": "chaney_1911_2005",
+    "glacier": "Chaney Glacier",
+    "years": [
+     1911,
+     2005
+    ],
+    "status": "auto",
+    "conf": 0.7538,
+    "pose": {
+     "yaw": 163.128,
+     "pitch": 3.253,
+     "roll": -2.391,
+     "fov": 42.682
+    },
+    "rerun": {
+     "conf": 0.7538,
+     "pose": {
+      "yaw": 163.128,
+      "pitch": 3.253,
+      "roll": -2.391,
+      "fov": 42.682
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.995,
+    "sky_coverage": 0.74,
+    "sky_iou_stored": 0.995,
+    "t": {
+     "pano_or_cache_s": 0.71,
+     "skyline_s": 0.41,
+     "topk_s": 20.3,
+     "render_pano_s": 4.89,
+     "render_now_s": 4.98,
+     "retreat_s": 1.01
+    },
+    "retreat": {
+     "status": "measured",
+     "direction": "retreated",
+     "retreat_m": 410,
+     "minus_m": 29,
+     "plus_m": 10,
+     "terminus_point_m": 383,
+     "p90_m": 417,
+     "margin_geometry": "terminus",
+     "flow_alignment": 1.0,
+     "front_flow_angle_deg": 67,
+     "valid_fraction": 0.9,
+     "reason": null,
+     "warnings": [],
+     "reference_glacier": "Chaney Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 49,
+      "ess": 43.3,
+      "temperature": 0.7689,
+      "floor_m": 10.0
+     },
+     "seed_retreat_m": {
+      "0": 410
+     },
+     "stored_retreat_m": 408,
+     "consistency": {
+      "inside_1966_frac": 0.0,
+      "d_2015_median_m": 394.986,
+      "gap_1966_2015_median_m": 33.294,
+      "excess_median_m": 377.762
+     }
+    }
+   },
+   {
+    "id": "grinnell_1920_2008_2",
+    "glacier": "Grinnell Glacier",
+    "years": [
+     1920,
+     2008
+    ],
+    "status": "auto",
+    "conf": 0.6478,
+    "pose": {
+     "yaw": 306.579,
+     "pitch": -2.682,
+     "roll": -2.017,
+     "fov": 39.091
+    },
+    "rerun": {
+     "conf": 0.6478,
+     "pose": {
+      "yaw": 306.579,
+      "pitch": -2.682,
+      "roll": -2.017,
+      "fov": 39.091
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.916,
+    "sky_coverage": 0.635,
+    "sky_iou_stored": 0.916,
+    "t": {
+     "pano_or_cache_s": 0.69,
+     "skyline_s": 0.3,
+     "topk_s": 21.8,
+     "render_pano_s": 4.19,
+     "render_now_s": 6.36,
+     "retreat_s": 1.49
+    },
+    "retreat": {
+     "status": "measured",
+     "direction": "retreated",
+     "retreat_m": 420,
+     "minus_m": 34,
+     "plus_m": 33,
+     "terminus_point_m": 700,
+     "p90_m": 622,
+     "margin_geometry": "lateral",
+     "flow_alignment": 1.0,
+     "front_flow_angle_deg": 19,
+     "valid_fraction": 1.0,
+     "reason": null,
+     "warnings": [],
+     "reference_glacier": "Grinnell Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 43,
+      "ess": 40.9,
+      "temperature": 1.1533,
+      "floor_m": 10.8
+     },
+     "seed_retreat_m": {
+      "0": 420
+     },
+     "stored_retreat_m": 424,
+     "consistency": {
+      "inside_1966_frac": 0.175,
+      "d_2015_median_m": 407.226,
+      "gap_1966_2015_median_m": 144.943,
+      "excess_median_m": 262.283
+     }
+    }
+   },
+   {
+    "id": "grinnell_gem_salamander_1911_2008",
+    "glacier": "Grinnell Glacier",
+    "years": [
+     1911,
+     2008
+    ],
+    "status": "auto",
+    "conf": 0.8646,
+    "pose": {
+     "yaw": 229.235,
+     "pitch": 1.784,
+     "roll": 2.236,
+     "fov": 35.265
+    },
+    "rerun": {
+     "conf": 0.8646,
+     "pose": {
+      "yaw": 229.235,
+      "pitch": 1.784,
+      "roll": 2.236,
+      "fov": 35.265
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.961,
+    "sky_coverage": 0.645,
+    "sky_iou_stored": 0.961,
+    "t": {
+     "pano_or_cache_s": 0.01,
+     "skyline_s": 0.33,
+     "topk_s": 12.26,
+     "render_pano_s": 2.82,
+     "render_now_s": 8.4,
+     "retreat_s": 1.64
+    },
+    "retreat": {
+     "status": "qualitative",
+     "direction": "retreated",
+     "retreat_m": null,
+     "minus_m": null,
+     "plus_m": null,
+     "terminus_point_m": null,
+     "p90_m": null,
+     "margin_geometry": "lateral",
+     "flow_alignment": 0.9,
+     "front_flow_angle_deg": 24,
+     "valid_fraction": 1.0,
+     "reason": "uncertainty_too_large",
+     "warnings": [],
+     "reference_glacier": "Grinnell Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 50,
+      "ess": 42.6,
+      "temperature": 0.5126,
+      "floor_m": 194.4
+     },
+     "seed_retreat_m": {
+      "0": null
+     },
+     "stored_retreat_m": null,
+     "consistency": {
+      "inside_1966_frac": 0.05,
+      "d_2015_median_m": 706.049,
+      "gap_1966_2015_median_m": 293.651,
+      "excess_median_m": 417.78
+     }
+    }
+   },
+   {
+    "id": "jackson_1941_2019",
+    "glacier": "Jackson Glacier",
+    "years": [
+     1941,
+     2019
+    ],
+    "status": "auto",
+    "conf": 0.8374,
+    "pose": {
+     "yaw": 203.093,
+     "pitch": 3.556,
+     "roll": 0.899,
+     "fov": 18.89
+    },
+    "rerun": {
+     "conf": 0.8374,
+     "pose": {
+      "yaw": 203.093,
+      "pitch": 3.556,
+      "roll": 0.899,
+      "fov": 18.89
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.995,
+    "sky_coverage": 0.769,
+    "sky_iou_stored": 0.995,
+    "t": {
+     "pano_or_cache_s": 0.0,
+     "skyline_s": 0.21,
+     "topk_s": 20.17,
+     "render_pano_s": 2.2,
+     "render_now_s": 13.22,
+     "retreat_s": 4.14
+    },
+    "retreat": {
+     "status": "qualitative",
+     "direction": "retreated",
+     "retreat_m": null,
+     "minus_m": null,
+     "plus_m": null,
+     "terminus_point_m": null,
+     "p90_m": null,
+     "margin_geometry": "terminus",
+     "flow_alignment": 1.0,
+     "front_flow_angle_deg": 53,
+     "valid_fraction": 1.0,
+     "reason": "uncertainty_too_large",
+     "warnings": [],
+     "reference_glacier": "Jackson Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 50,
+      "ess": 44.2,
+      "temperature": 0.7689,
+      "floor_m": 1020.6
+     },
+     "seed_retreat_m": {
+      "0": null
+     },
+     "stored_retreat_m": null,
+     "consistency": {
+      "inside_1966_frac": 0.0,
+      "d_2015_median_m": 852.376,
+      "gap_1966_2015_median_m": 0.0,
+      "excess_median_m": 852.376
+     }
+    }
+   },
+   {
+    "id": "shepard_1913_2005",
+    "glacier": "Shepard Glacier",
+    "years": [
+     1913,
+     2005
+    ],
+    "status": "auto",
+    "conf": 0.6921,
+    "pose": {
+     "yaw": 257.645,
+     "pitch": -0.399,
+     "roll": 3.954,
+     "fov": 34.22
+    },
+    "rerun": {
+     "conf": 0.6921,
+     "pose": {
+      "yaw": 257.645,
+      "pitch": -0.399,
+      "roll": 3.954,
+      "fov": 34.22
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.98,
+    "sky_coverage": 0.752,
+    "sky_iou_stored": 0.98,
+    "t": {
+     "pano_or_cache_s": 0.01,
+     "skyline_s": 0.24,
+     "topk_s": 14.0,
+     "render_pano_s": 2.46,
+     "render_now_s": 12.04,
+     "retreat_s": 1.77
+    },
+    "retreat": {
+     "status": "measured",
+     "direction": "retreated",
+     "retreat_m": 313,
+     "minus_m": 19,
+     "plus_m": 31,
+     "terminus_point_m": 425,
+     "p90_m": 413,
+     "margin_geometry": "terminus",
+     "flow_alignment": 1.0,
+     "front_flow_angle_deg": 73,
+     "valid_fraction": 1.0,
+     "reason": null,
+     "warnings": [],
+     "reference_glacier": "Shepard Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 50,
+      "ess": 42.6,
+      "temperature": 0.7689,
+      "floor_m": 10.0
+     },
+     "seed_retreat_m": {
+      "0": 313
+     },
+     "stored_retreat_m": 319,
+     "consistency": {
+      "inside_1966_frac": 0.0,
+      "d_2015_median_m": 315.495,
+      "gap_1966_2015_median_m": 31.558,
+      "excess_median_m": 283.937
+     }
+    }
+   },
+   {
+    "id": "swiftcurrent_1911_2013",
+    "glacier": "Swiftcurrent Glacier",
+    "years": [
+     1911,
+     2013
+    ],
+    "status": "auto",
+    "conf": 0.7199,
+    "pose": {
+     "yaw": 149.813,
+     "pitch": -5.638,
+     "roll": 0.557,
+     "fov": 42.091
+    },
+    "rerun": {
+     "conf": 0.7199,
+     "pose": {
+      "yaw": 149.813,
+      "pitch": -5.638,
+      "roll": 0.557,
+      "fov": 42.091
+     },
+     "d_yaw": 0.0,
+     "d_pitch": 0.0,
+     "d_fov": 0.0
+    },
+    "sky_iou": 0.935,
+    "sky_coverage": 0.837,
+    "sky_iou_stored": 0.935,
+    "t": {
+     "pano_or_cache_s": 0.01,
+     "skyline_s": 0.37,
+     "topk_s": 22.88,
+     "render_pano_s": 3.97,
+     "render_now_s": 18.0,
+     "retreat_s": 3.72
+    },
+    "retreat": {
+     "status": "measured",
+     "direction": "retreated",
+     "retreat_m": 285,
+     "minus_m": 10,
+     "plus_m": 10,
+     "terminus_point_m": 284,
+     "p90_m": 311,
+     "margin_geometry": "terminus",
+     "flow_alignment": 0.97,
+     "front_flow_angle_deg": 78,
+     "valid_fraction": 1.0,
+     "reason": null,
+     "warnings": [],
+     "reference_glacier": "Swiftcurrent Glacier",
+     "mc": {
+      "samples": 50,
+      "usable": 31,
+      "ess": 31.0,
+      "temperature": null,
+      "floor_m": 10.0
+     },
+     "seed_retreat_m": {
+      "0": 285
+     },
+     "stored_retreat_m": 286,
+     "consistency": {
+      "inside_1966_frac": 0.0,
+      "d_2015_median_m": 284.411,
+      "gap_1966_2015_median_m": 0.0,
+      "excess_median_m": 270.378
+     }
+    }
+   }
+  ],
+  "retreat_sensitivity": [
+   {
+    "id": "chaney_1911_2005",
+    "radius_m": 100.0,
+    "bearing": 136.6,
+    "pose_status": "auto",
+    "conf": 0.5516,
+    "status": "measured",
+    "retreat_m": 407,
+    "reason": null,
+    "retreat_if_accepted_m": 407,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "chaney_1911_2005",
+    "radius_m": 250.0,
+    "bearing": 351.3,
+    "pose_status": "auto",
+    "conf": 0.6851,
+    "status": "measured",
+    "retreat_m": 673,
+    "reason": null,
+    "retreat_if_accepted_m": 673,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "chaney_1911_2005",
+    "radius_m": 500.0,
+    "bearing": 19.7,
+    "pose_status": "auto",
+    "conf": 0.5396,
+    "status": "measured",
+    "retreat_m": 666,
+    "reason": null,
+    "retreat_if_accepted_m": 666,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "grinnell_1920_2008_2",
+    "radius_m": 100.0,
+    "bearing": 136.6,
+    "pose_status": "auto",
+    "conf": 0.5876,
+    "status": "measured",
+    "retreat_m": 428,
+    "reason": null,
+    "retreat_if_accepted_m": 428,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "grinnell_1920_2008_2",
+    "radius_m": 250.0,
+    "bearing": 351.3,
+    "pose_status": "auto",
+    "conf": 0.9605,
+    "status": "measured",
+    "retreat_m": 407,
+    "reason": null,
+    "retreat_if_accepted_m": 407,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "grinnell_1920_2008_2",
+    "radius_m": 500.0,
+    "bearing": 19.7,
+    "pose_status": "needs_click",
+    "conf": 0.3282,
+    "status": "qualitative",
+    "retreat_m": null,
+    "reason": "pose_unconfirmed",
+    "retreat_if_accepted_m": 3257,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "shepard_1913_2005",
+    "radius_m": 100.0,
+    "bearing": 136.6,
+    "pose_status": "auto",
+    "conf": 0.6873,
+    "status": "measured",
+    "retreat_m": 293,
+    "reason": null,
+    "retreat_if_accepted_m": 293,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "shepard_1913_2005",
+    "radius_m": 250.0,
+    "bearing": 351.3,
+    "pose_status": "needs_click",
+    "conf": 0.2789,
+    "status": "qualitative",
+    "retreat_m": null,
+    "reason": "pose_unconfirmed",
+    "retreat_if_accepted_m": null,
+    "reason_if_accepted": "uncertainty_too_large"
+   },
+   {
+    "id": "shepard_1913_2005",
+    "radius_m": 500.0,
+    "bearing": 19.7,
+    "pose_status": "needs_click",
+    "conf": 0.287,
+    "status": "qualitative",
+    "retreat_m": null,
+    "reason": "pose_unconfirmed",
+    "retreat_if_accepted_m": null,
+    "reason_if_accepted": "uncertainty_too_large"
+   },
+   {
+    "id": "swiftcurrent_1911_2013",
+    "radius_m": 100.0,
+    "bearing": 136.6,
+    "pose_status": "auto",
+    "conf": 0.4731,
+    "status": "measured",
+    "retreat_m": 293,
+    "reason": null,
+    "retreat_if_accepted_m": 293,
+    "reason_if_accepted": null
+   },
+   {
+    "id": "swiftcurrent_1911_2013",
+    "radius_m": 250.0,
+    "bearing": 351.3,
+    "pose_status": "auto",
+    "conf": 0.8155,
+    "status": "qualitative",
+    "retreat_m": null,
+    "reason": "uncertainty_too_large",
+    "retreat_if_accepted_m": null,
+    "reason_if_accepted": "uncertainty_too_large"
+   },
+   {
+    "id": "swiftcurrent_1911_2013",
+    "radius_m": 500.0,
+    "bearing": 19.7,
+    "pose_status": "auto",
+    "conf": 0.7442,
+    "status": "measured",
+    "retreat_m": 312,
+    "reason": null,
+    "retreat_if_accepted_m": 312,
+    "reason_if_accepted": null
+   }
+  ]
+ },
+ "runtime": {
+  "note": "serial, one process, gallery items (photo ~1260 px wide)",
+  "render_pano_s": {
+   "median": 0.92,
+   "max": 1.7,
+   "n": 6
+  },
+  "skyline_s": {
+   "median": 0.17,
+   "max": 0.27,
+   "n": 6
+  },
+  "topk_s": {
+   "median": 8.29,
+   "max": 10.3,
+   "n": 6
+  },
+  "one_click_s": {
+   "median": 0.53,
+   "max": 0.67,
+   "n": 6
+  },
+  "retreat_s": {
+   "median": 0.61,
+   "max": 0.72,
+   "n": 6
+  },
+  "render_now_s": {
+   "median": 3.79,
+   "max": 5.15,
+   "n": 6
+  }
+ }
+}

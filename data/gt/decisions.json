@@ -1,0 +1,139 @@
+{
+ "clements_1928_2014_modern": {
+  "status": "rejected",
+  "reason": "ditolak audit GT: ketiga GCP (Mount Gould el 6,4°, min@21.5 3,8°, Bishops Cap 7,2°) berada di bawah skyline DEM (~8,5°) → tertutup punggungan dekat, salah identifikasi; sky_iou pada pose GT 0,347 (<0,85). Pose matcher (sky_iou 0,983) tidak dipakai sebagai GT",
+  "note": "3 GCP: Mount Gould, min@21.5, Bishops Cap (fit residu 0,449° tetap lolos; ditolak oleh gerbang sky_iou)"
+ },
+ "clements_1928_2014_historic": {
+  "status": "rejected",
+  "reason": "foto historis didominasi morena dekat; titik skyline tidak dapat dipastikan sebagai GCP (3 titik residu lemah)"
+ },
+ "grinnell_1936_2014_historic": {
+  "status": "rejected",
+  "reason": "Garden Wall sangat dekat, relief DEM tidak membedakan; hanya 2 puncak terpisah, identifikasi tidak pasti"
+ },
+ "grinnell_1936_2014_modern": {
+  "status": "rejected",
+  "reason": "Garden Wall sangat dekat, relief DEM tidak membedakan; hanya 2 puncak terpisah, identifikasi tidak pasti"
+ },
+ "agassiz_1943_2005_modern": {
+  "status": "rejected",
+  "reason": "kandidat skyline ambigu terhadap panorama DEM; tidak ada 3 titik yang dapat diidentifikasi dengan yakin"
+ },
+ "boulder_1932_2005_modern": {
+  "status": "rejected",
+  "reason": "kandidat skyline ambigu terhadap panorama DEM; tidak ada 3 titik yang dapat diidentifikasi dengan yakin"
+ },
+ "chaney_term_1911_2005_modern": {
+  "status": "rejected",
+  "reason": "relief skyline DEM rendah (≤14°) dan datar; identifikasi ambigu"
+ },
+ "grinnell_1920_2008_3_modern": {
+  "status": "rejected",
+  "reason": "3–4 GCP dicoba, residu 0,73/0,61 lalu 0,90/1,50/0,55° (>0,5°); identifikasi tidak stabil"
+ },
+ "sperry_1930_2008_modern": {
+  "status": "rejected",
+  "reason": "3 GCP dicoba (max@65.4, min@66.8, max@72.5): residu 0,62/0,86/0,35° (>0,5°); identifikasi tidak stabil"
+ },
+ "grinnell_1940_2016_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1940_2013_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1920_2008_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1910_2016_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1910_2013_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1923_2008_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1926_2008_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1924_2008_2_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "iceberg_1940_2008_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "jackson_1912_2009_modern": {
+  "status": "rejected",
+  "reason": "tidak ada langit/skyline jelas (foto oblique/dekat/morena); GCP tidak dapat diidentifikasi dengan pasti"
+ },
+ "grinnell_1938_2019_modern": {
+  "status": "rejected",
+  "reason": "foto udara/oblique tinggi; bukan pandangan darat dengan skyline"
+ },
+ "piegan_1938_1998_modern": {
+  "status": "rejected",
+  "reason": "kredit GNP Archives/Hileman — hak tidak jelas, dikecualikan"
+ },
+ "sperry_1907_2001_modern": {
+  "status": "rejected",
+  "reason": "hanya satu puncak piramida; <3 GCP terpisah"
+ },
+ "grinnell_1887_2008_modern": {
+  "status": "rejected",
+  "reason": "dicoba 4 GCP (Mount Gould, min@222.0, Angel Wing, min@231.4): residu 0,42/0,60/0,32/0,39°; overlay skyline hasil fit tidak cocok dengan skyline foto di sisi kanan → identifikasi puncak tidak benar"
+ },
+ "grinnell_1915_2008_modern": {
+  "status": "rejected",
+  "reason": "dicoba 4 GCP (Bishops Cap, Mount Gould, Angel Wing, Mount Grinnell): residu 1,5/2,2/1,3/0,48°, fov hasil fit 90° tidak masuk akal → identifikasi salah"
+ },
+ "grinnell_1900_2008_modern": {
+  "status": "rejected",
+  "reason": "dicoba 4 GCP (Mount Gould, Angel Wing, max@218.1, max@225.0): semua residu 1,9–3,5° → identifikasi tidak cocok"
+ },
+ "grinnell_1888_2016_modern": {
+  "status": "rejected",
+  "reason": "dicoba 4 GCP (Mount Gould, Angel Wing, max@220.1, max@227.0): residu 0,55–3,6° → identifikasi tidak cocok"
+ },
+ "red_eagle_logan_1914_2009_modern": {
+  "status": "rejected",
+  "reason": "hanya 1 fitur teridentifikasi pasti (tanduk Mount Logan, 1,6 km); sisanya massif dekat dan pegunungan jauh berelief DEM <2° yang tidak dapat dibedakan"
+ },
+ "sexton_1930_2018_modern": {
+  "status": "rejected",
+  "reason": "satu massif dekat mendominasi (tanpa pasangan fitur skyline lain); hanya puncak + 1 bahu, tidak ada ≥3 fitur teridentifikasi"
+ },
+ "sexton_1901_1998_modern": {
+  "status": "rejected",
+  "reason": "satu massif dekat mendominasi; puncak + 2 bahu tak bernama, tidak dapat dicocokkan unik ke skyline DEM"
+ },
+ "sperry_1913_2008_modern": {
+  "status": "rejected",
+  "reason": "foto panorama jahitan beberapa frame (rasio ~5:1), bukan satu proyeksi pinhole; model fokus/orientasi tunggal tidak berlaku"
+ },
+ "sperry_1930_2009_modern": {
+  "status": "rejected",
+  "reason": "dicoba 4 GCP (max@99.1/115.8/130.3/144.1): residu 2,2–6,6°; skyline foto (tembok gunung dekat) tidak sepadan dengan skyline DEM"
+ },
+ "swiftcurrent_1910_2016_modern": {
+  "status": "rejected",
+  "reason": "hanya 1 puncak dekat (max@247.7) teridentifikasi; sisanya pegunungan jauh berelief DEM <2° tanpa fitur unik"
+ },
+ "swiftcurrent_1930_2015_modern": {
+  "status": "rejected",
+  "reason": "foto dari punggungan tinggi menghadap ke bawah; skyline DEM relief ≈0° (el −1…2°) kecuali satu blok besar; tidak ada ≥3 fitur unik"
+ },
+ "swiftcurrent_1900_2013_modern": {
+  "status": "accepted",
+  "note": "4 GCP skyline DEM (max@161.6, max@177.4, min@165.0, max@149.0); overlay fit cocok dengan skyline foto; titik berresidu >0,5° dibuang oleh gt_sanity"
+ }
+}

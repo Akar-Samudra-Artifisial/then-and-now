@@ -1,0 +1,30 @@
+[project]
+name = "tnapi"
+version = "0.1.0"
+description = "Then & Now API (FastAPI): gallery, photo upload, locate, hybrid pose"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi[standard]>=0.115",
+    "python-multipart>=0.0.20",
+    "thennow",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "httpx>=0.28"]
+
+[tool.uv.sources]
+thennow = { path = "../pipeline", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tnapi"]
+
+[tool.fastapi]
+entrypoint = "tnapi.main:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,122 @@
+{
+ "id": "swiftcurrent_1900_2013_modern",
+ "pair_id": "swiftcurrent_1900_2013",
+ "glacier": "Swiftcurrent Glacier",
+ "era": "modern",
+ "date": "9/4/2013",
+ "photographer": "L McKeon",
+ "station_lat": 48.782415,
+ "station_lon": -113.75213,
+ "station_elev": 2026.5,
+ "station_source": "USGS data release doi:10.5066/P9CQDA7S (Photo Latitude/Longitude foto modern)",
+ "source_url": "https://www.sciencebase.gov/catalog/item/5f11eca282ce21d4c409d2d7",
+ "credit": "L McKeon / USGS Glacier Field Station (USGS, domain publik)",
+ "license": "USGS — domain publik (lihat rights_url)",
+ "rights_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+ "image_file": "data/photos/swiftcurrent_1900_2013_modern.jpg",
+ "width": 900,
+ "height": 568,
+ "peaks": [
+  {
+   "name": "max@177.4",
+   "kind": "dem-skyline",
+   "lat": 48.76771796876669,
+   "lon": -113.75031357148266,
+   "z": 2393.6,
+   "u": 722.0,
+   "v": 156.0,
+   "u_visual": 700.0,
+   "v_visual": 160.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.08
+  },
+  {
+   "name": "min@165.0",
+   "kind": "dem-skyline",
+   "lat": 48.76608361624179,
+   "lon": -113.74454382021987,
+   "z": 2434.5,
+   "u": 455.0,
+   "v": 181.5,
+   "u_visual": 440.0,
+   "v_visual": 182.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.138
+  },
+  {
+   "name": "max@149.0",
+   "kind": "dem-skyline",
+   "lat": 48.766741488926684,
+   "lon": -113.73669207995887,
+   "z": 2576.7,
+   "u": 100.0,
+   "v": 112.0,
+   "u_visual": 100.0,
+   "v_visual": 112.0,
+   "snapped": false,
+   "confidence": "med",
+   "sanity_resid_deg": 0.061
+  }
+ ],
+ "gcps": [
+  {
+   "name": "max@177.4",
+   "kind": "dem-skyline",
+   "lat": 48.76771796876669,
+   "lon": -113.75031357148266,
+   "z": 2393.6,
+   "u": 722.0,
+   "v": 156.0,
+   "u_visual": 700.0,
+   "v_visual": 160.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.08
+  },
+  {
+   "name": "min@165.0",
+   "kind": "dem-skyline",
+   "lat": 48.76608361624179,
+   "lon": -113.74454382021987,
+   "z": 2434.5,
+   "u": 455.0,
+   "v": 181.5,
+   "u_visual": 440.0,
+   "v_visual": 182.0,
+   "snapped": true,
+   "confidence": "med",
+   "sanity_resid_deg": 0.138
+  },
+  {
+   "name": "max@149.0",
+   "kind": "dem-skyline",
+   "lat": 48.766741488926684,
+   "lon": -113.73669207995887,
+   "z": 2576.7,
+   "u": 100.0,
+   "v": 112.0,
+   "u_visual": 100.0,
+   "v_visual": 112.0,
+   "snapped": false,
+   "confidence": "med",
+   "sanity_resid_deg": 0.061
+  }
+ ],
+ "pose_gcp": {
+  "yaw": 164.77,
+  "pitch": 7.38,
+  "roll": -0.97,
+  "fov": 39.38
+ },
+ "residual_deg": {
+  "median": 0.08,
+  "max": 0.138
+ },
+ "sanity_notes": [
+  "max@161.6 dibuang (residu 0.96°)"
+ ],
+ "annotator": "agent-visual",
+ "note": "4 GCP skyline DEM (max@161.6, max@177.4, min@165.0, max@149.0); overlay fit cocok dengan skyline foto; titik berresidu >0,5° dibuang oleh gt_sanity"
+}

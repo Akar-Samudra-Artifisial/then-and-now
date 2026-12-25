@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Data lokal / besar (lihat README untuk cara membuatnya)
+data/uploads/
+data/dem/
+data/cache/
+# NAIP ortho cache (~360 MB, scripts/build_ortho.py); index.json is committed
+data/ortho/*.npy
+data/ortho/*.tmp
+*.tmp.npz
+*.tmp.png
+
+# OS / editor
+.DS_Store
+.env
+.env.*
+
+# Node / Next.js
+node_modules/
+.next/
+
+# Contoh env tetap dikomit (.env.* di atas mengabaikannya)
+!.env.example
+
+# Log & cuplikan verifikasi
+*.log
+.verify-*.png

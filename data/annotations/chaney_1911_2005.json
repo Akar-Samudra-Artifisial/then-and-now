@@ -1,0 +1,36 @@
+{
+  "id": "chaney_1911_2005",
+  "width": 1260,
+  "height": 894,
+  "ice_front_px": [
+    [
+      21,
+      782
+    ],
+    [
+      116,
+      788
+    ],
+    [
+      210,
+      772
+    ],
+    [
+      305,
+      740
+    ],
+    [
+      389,
+      698
+    ]
+  ],
+  "note": "Lower edge of the Chaney Glacier tongue (lower left); the middle of the front is hidden behind a knoll.",
+  "skyline_invalid_ranges": [
+    [
+      0,
+      282
+    ]
+  ],
+  "skyline_note": "Columns 0-282: the skyline detector follows the burned-in 'Chaney Glacier' caption (v 21-36 px) instead of the ridge (v ~200 px).",
+  "annotated_by": "agent, visual inspection of the historic photo"
+}

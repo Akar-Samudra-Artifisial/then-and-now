@@ -1,0 +1,84 @@
+{
+  "jitter_m": 100.0,
+  "nominal": {
+    "status": "auto",
+    "confidence": 0.4709,
+    "pose": {
+      "yaw": 156.438,
+      "pitch": 8.349,
+      "roll": 5.355,
+      "fov_deg": 23.626
+    }
+  },
+  "jitters": [
+    {
+      "bearing": 0.0,
+      "lat": 48.779429,
+      "lon": -113.755874,
+      "status": "auto",
+      "confidence": 0.4703,
+      "pose": {
+        "yaw": 158.473,
+        "pitch": -11.955,
+        "roll": 1.334,
+        "fov_deg": 69.105
+      },
+      "error": null
+    },
+    {
+      "bearing": 90.0,
+      "lat": 48.778563,
+      "lon": -113.754466,
+      "status": "needs_click",
+      "confidence": 0.4312,
+      "pose": {
+        "yaw": 318.022,
+        "pitch": 27.419,
+        "roll": -4.563,
+        "fov_deg": 40.961
+      },
+      "error": null
+    },
+    {
+      "bearing": 180.0,
+      "lat": 48.777632,
+      "lon": -113.755776,
+      "status": "auto",
+      "confidence": 0.4499,
+      "pose": {
+        "yaw": 299.899,
+        "pitch": 2.013,
+        "roll": -4.17,
+        "fov_deg": 71.187
+      },
+      "error": null
+    },
+    {
+      "bearing": 270.0,
+      "lat": 48.778498,
+      "lon": -113.757185,
+      "status": "auto",
+      "confidence": 0.4539,
+      "pose": {
+        "yaw": 293.9,
+        "pitch": 28.563,
+        "roll": -2.225,
+        "fov_deg": 34.141
+      },
+      "error": null
+    }
+  ],
+  "n_auto": 3,
+  "n_agree": 1,
+  "n_jitters": 4,
+  "yaw_spread_deg": 161.584,
+  "parallax_deg": 20.323,
+  "yaw_tol_deg": 21.323,
+  "stable": false,
+  "status": "needs_click",
+  "guard_flags": [
+    "pin_unstable"
+  ],
+  "guard_reason": "pin_unstable",
+  "cached": false
+}

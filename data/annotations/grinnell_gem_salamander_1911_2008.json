@@ -1,0 +1,29 @@
+{
+  "id": "grinnell_gem_salamander_1911_2008",
+  "width": 620,
+  "height": 418,
+  "ice_front_px": [
+    [
+      240,
+      140
+    ],
+    [
+      300,
+      148
+    ],
+    [
+      360,
+      150
+    ],
+    [
+      420,
+      142
+    ],
+    [
+      470,
+      138
+    ]
+  ],
+  "note": "Lower edge of Grinnell Glacier, ending at the cliff top above the waterfalls.",
+  "annotated_by": "agent, visual inspection of the historic photo"
+}

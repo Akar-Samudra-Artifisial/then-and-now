@@ -1,0 +1,75 @@
+Then & Now
+Copyright 2026 The Then & Now authors
+
+This product's source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+The data it uses is NOT covered by that license and remains under the terms of each source.
+
+DATA & ATTRIBUTION
+
+Repeat photographs
+  McKeon, L.A., Fagre, D.B., Peitzsch, E.H. (2021). Glaciers of Glacier National Park Repeat
+  Photography Collection. U.S. Geological Survey data release. https://doi.org/10.5066/P9CQDA7S
+  Photos taken by USGS staff are generally in the U.S. public domain
+  (https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits); this is not
+  claimed for any photo whose rights are listed below as still to be verified.
+  Some historic photos in this collection come from other archives; their rights follow those
+  archives. Per-photo credit is in each gallery item's `credit` field, and `rights_url` /
+  `source_url` link to the ScienceBase item page.
+
+  Gallery credits:
+  - chaney_1911_2005: Then MR Campbell (1911, USGS Photographic Library);
+    Now K Milone (2005, USGS Glacier Field Station)
+  - grinnell_gem_salamander_1911_2008: Then TW Stanton (1911, USGS Photographic Library);
+    Now L McKeon (2008, USGS Glacier Field Station)
+  - swiftcurrent_1911_2013: Then MR Campbell (1911, USGS Photographic Library);
+    Now L McKeon (2013, USGS Repeat Photography)
+  - grinnell_1920_2008_2: Then WC Alden (1920, USGS Photographic Library);
+    Now C Miller (2008, USGS Glacier Field Station)
+  - jackson_1941_2019: Then Marion Post Wolcott (1941); Library of Congress, Prints & Photographs
+    Division, Farm Security Administration/Office of War Information Black-and-White Negatives;
+    Now L McKeon (2019, USGS Repeat Photography)
+  - shepard_1913_2005: Then WC Alden (1913, USGS Photographic Library);
+    Now B Reardon (2005, USGS Glacier Field Station)
+
+  Historic photo from the Library of Congress:
+  - jackson_1941_2019 historic photo: Marion Post Wolcott (1910–1990), August 1941, "Glacier seen
+    from Logan Pass. Going-to-the-Sun highway, Glacier Park, Montana", digital ID fsa 8c15403,
+    LCCN 2017807470, https://www.loc.gov/item/2017807470/ . Identified as Jackson Glacier by the
+    USGS ScienceBase item https://www.sciencebase.gov/catalog/item/6070ac45d34ef998701adf78 .
+    Rights advisory: "No known restrictions." "The contents of the Library of Congress Farm
+    Security Administration/Office of War Information Black-and-White Negatives are in the public
+    domain and are free to use and reuse."
+    Credit line: Library of Congress, Prints & Photographs Division, Farm Security
+    Administration/Office of War Information Black-and-White Negatives.
+
+  Rights still to be verified:
+  - Per-photo rights statements on the ScienceBase item pages have not been checked one by one.
+
+Elevation data
+  - USGS 3D Elevation Program (3DEP) 1/3 arc-second DEM — U.S. public domain.
+  - Copernicus DEM GLO-30 (used for terrain beyond ~10 km): © DLR e.V. 2010–2014 and
+    © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union
+    and ESA; all rights reserved.
+
+Place names
+  - USGS Geographic Names Information System (GNIS) — U.S. public domain.
+
+Glacier outlines (retreat measurement; data/margins/gnp_2015.geojson, gnp_1966.geojson)
+  Fagre, D.B., McKeon, L.A., Dick, K.A., and Fountain, A.G., 2017, Glacier margin time series
+  (1966, 1998, 2005, 2015) of the named glaciers of Glacier National Park, MT, USA:
+  U.S. Geological Survey data release, https://doi.org/10.5066/F7P26WB1
+  License: CC0 1.0 (public domain dedication). Downloaded from ScienceBase (2015 and 1966
+  shapefiles) by scripts/build_margins.py, reprojected from EPSG:26912 to WGS84 and thinned to a
+  2 m vertex spacing; attributes reduced to glacier name, year and area.
+
+Imagery (synthetic "today" render; data/ortho/, data/gallery/render/)
+  Imagery: USDA NAIP 2021 (public domain). USDA Farm Production and Conservation Business Center,
+  National Agriculture Imagery Program (NAIP), Montana 2021, 60 cm; Cloud-Optimized GeoTIFFs
+  obtained from the Microsoft Planetary Computer NAIP collection
+  (https://planetarycomputer.microsoft.com/dataset/naip), selected by naip:year = 2021 and
+  naip:state = mt, by scripts/build_ortho.py and resampled to 5 m. The source item ids and
+  acquisition dates are listed in data/ortho/index.json. The gallery renders combine it with the
+  DEMs and glacier outlines listed above.
+
+Ice-front annotations (data/annotations/*.json)
+  Drawn for this project on the historic gallery photos; same terms as the source code.

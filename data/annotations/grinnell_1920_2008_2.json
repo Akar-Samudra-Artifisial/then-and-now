@@ -1,0 +1,25 @@
+{
+  "id": "grinnell_1920_2008_2",
+  "width": 630,
+  "height": 344,
+  "ice_front_px": [
+    [
+      200,
+      275
+    ],
+    [
+      300,
+      280
+    ],
+    [
+      400,
+      278
+    ],
+    [
+      480,
+      275
+    ]
+  ],
+  "note": "Foot of the Grinnell Glacier ice where it meets the dark moraine; the far-left edge is left out because it lies on the foreground moraine (points left of u=200 hit the ground 30 m from the camera). The camera looks along the north-east side of the glacier, so this is a lateral margin, not the flow-line terminus at Upper Grinnell Lake used in the literature; the lower edge may also be partly hidden behind a dark mound.",
+  "annotated_by": "agent, visual inspection of the historic photo"
+}

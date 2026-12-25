@@ -1,0 +1,14 @@
+{
+ "status": "ok",
+ "points_px": [[25.2, 781.0], [113.3, 787.0], [214.1, 771.0], [302.3, 741.0], [390.5, 699.0]],
+ "points_norm": [[20, 870], [90, 880], [170, 865], [240, 830], [310, 785]],
+ "width": 1260,
+ "height": 894,
+ "confidence": 0.62,
+ "note": "Lower edge of the glacier tongue at lower left; middle hidden behind a knoll.",
+ "model": "nvidia/Nemotron-3.5-Super-VL",
+ "vlm_calls": 1,
+ "reason": null,
+ "retry_allowed": false,
+ "auto_suggest": false
+}

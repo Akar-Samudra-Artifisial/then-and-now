@@ -1,0 +1,17 @@
+{
+ "render_url": "http://localhost:8000/api/photos/04591d9baa5240f8833820a724cb9a77/render.jpg?v=1798188000684",
+ "outline_url": "http://localhost:8000/api/photos/04591d9baa5240f8833820a724cb9a77/render_outline.png?v=1798188000684",
+ "width": 630,
+ "height": 344,
+ "imagery": {
+  "source": "NAIP",
+  "year": 2021,
+  "coverage": 0.991
+ },
+ "alignment": {
+  "sky_iou": 0.916,
+  "coverage": 0.635,
+  "method": "global_masked",
+  "sky_iou_median": 0.957
+ }
+}
